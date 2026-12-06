@@ -1,0 +1,24 @@
+{
+  "config": {
+    "seed": 42,
+    "validation_fraction": 0.15,
+    "rotation_degrees": 15.0,
+    "hidden_dim": 64,
+    "bottleneck_dim": 4,
+    "batch_size": 64,
+    "source_epochs": 100,
+    "adaptation_epochs": 60,
+    "source_lr": 0.001,
+    "full_lr": 0.001,
+    "adapter_lr": 0.001,
+    "cpu_threads": 1
+  },
+  "source_epoch": 98,
+  "full_epoch": 60,
+  "adapter_epoch": 59,
+  "checkpoint_sha256": {
+    "adapter.pt": "0b7e1e2b92b560dc4a5a4b9dfb386ae8a89c9d05fa175b9af5b1e5329dc4b5af",
+    "full.pt": "5cc81ed158eca2eadb5b742a995ebb8d4462cdfbade1dcfcb35076542ddd8083",
+    "source.pt": "9b3f028bba18f756fd4d154b61893bf02789f958334974416db2efe75cfd28cb"
+  }
+}

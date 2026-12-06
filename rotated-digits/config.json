@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "validation_fraction": 0.15,
+  "rotation_degrees": 15.0,
+  "hidden_dim": 64,
+  "bottleneck_dim": 4,
+  "batch_size": 64,
+  "source_epochs": 100,
+  "adaptation_epochs": 60,
+  "source_lr": 0.001,
+  "full_lr": 0.001,
+  "adapter_lr": 0.001,
+  "cpu_threads": 1
+}

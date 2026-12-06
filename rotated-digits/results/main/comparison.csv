@@ -1,0 +1,4 @@
+condition,target_accuracy_percent,target_macro_f1,target_validation_accuracy_percent,total_parameters,target_trainable_parameters,target_trainable_percent,adaptation_seconds,epochs_completed,selected_epoch
+source_only,67.6126878130217,0.6659427425600762,71.0801393728223,4810,0,0.0,,0,
+full,95.32554257095158,0.953469587258344,97.38675958188153,4810,4810,100.0,1.0164552091155201,60,60
+adapter,92.37618252643294,0.9231053693861128,94.5993031358885,5390,580,10.760667903525047,1.1635711670387536,60,59

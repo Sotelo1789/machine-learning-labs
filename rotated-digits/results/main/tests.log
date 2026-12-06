@@ -1,0 +1,11 @@
+test_gradient_reaches_down_projection_with_active_relu (test_experiment.AdapterTests.test_gradient_reaches_down_projection_with_active_relu) ... ok
+test_identity_and_counts (test_experiment.AdapterTests.test_identity_and_counts) ... ok
+test_invalid_bottleneck (test_experiment.AdapterTests.test_invalid_bottleneck) ... ok
+test_reproducible_training_order_and_model (test_experiment.AdapterTests.test_reproducible_training_order_and_model) ... ok
+test_rotation_shape_range_and_identity (test_experiment.AdapterTests.test_rotation_shape_range_and_identity) ... ok
+test_training_freezes_base_but_updates_adapter (test_experiment.AdapterTests.test_training_freezes_base_but_updates_adapter) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.137s
+
+OK

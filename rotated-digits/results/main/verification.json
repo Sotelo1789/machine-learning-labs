@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "verified": [
+    "dataset hash and split IDs",
+    "disjoint train/validation IDs",
+    "selected checkpoint file hashes",
+    "frozen base exact equality",
+    "all target predictions",
+    "all confusion matrices",
+    "accuracy and macro-F1",
+    "parameter counts",
+    "source test predictions"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "rows": [
+    {
+      "condition": "source_only",
+      "target_accuracy_percent": 67.6126878130217,
+      "target_macro_f1": 0.6659427425600762,
+      "target_validation_accuracy_percent": 71.0801393728223,
+      "total_parameters": 4810,
+      "target_trainable_parameters": 0,
+      "target_trainable_percent": 0.0,
+      "adaptation_seconds": "",
+      "epochs_completed": 0,
+      "selected_epoch": ""
+    },
+    {
+      "condition": "full",
+      "target_accuracy_percent": 95.32554257095158,
+      "target_macro_f1": 0.953469587258344,
+      "target_validation_accuracy_percent": 97.38675958188153,
+      "total_parameters": 4810,
+      "target_trainable_parameters": 4810,
+      "target_trainable_percent": 100.0,
+      "adaptation_seconds": 1.0164552091155201,
+      "epochs_completed": 60,
+      "selected_epoch": 60
+    },
+    {
+      "condition": "adapter",
+      "target_accuracy_percent": 92.37618252643294,
+      "target_macro_f1": 0.9231053693861128,
+      "target_validation_accuracy_percent": 94.5993031358885,
+      "total_parameters": 5390,
+      "target_trainable_parameters": 580,
+      "target_trainable_percent": 10.760667903525047,
+      "adaptation_seconds": 1.1635711670387536,
+      "epochs_completed": 60,
+      "selected_epoch": 59
+    }
+  ],
+  "errors": {
+    "full": {
+      "error_count": 84,
+      "first_six_error_indices": [
+        2,
+        5,
+        37,
+        54,
+        77,
+        87
+      ],
+      "common_confusions": [
+        {
+          "count": 7,
+          "true": 8,
+          "predicted": 9
+        },
+        {
+          "count": 7,
+          "true": 1,
+          "predicted": 9
+        },
+        {
+          "count": 6,
+          "true": 8,
+          "predicted": 1
+        },
+        {
+          "count": 6,
+          "true": 7,
+          "predicted": 5
+        },
+        {
+          "count": 5,
+          "true": 7,
+          "predicted": 9
+        }
+      ]
+    },
+    "adapter": {
+      "error_count": 137,
+      "first_six_error_indices": [
+        5,
+        19,
+        37,
+        69,
+        77,
+        95
+      ],
+      "common_confusions": [
+        {
+          "count": 15,
+          "true": 8,
+          "predicted": 1
+        },
+        {
+          "count": 10,
+          "true": 7,
+          "predicted": 5
+        },
+        {
+          "count": 9,
+          "true": 8,
+          "predicted": 3
+        },
+        {
+          "count": 7,
+          "true": 7,
+          "predicted": 4
+        },
+        {
+          "count": 7,
+          "true": 3,
+          "predicted": 2
+        }
+      ]
+    }
+  },
+  "source_test_accuracy_percent": 94.76905954368392,
+  "parameter_reduction_percent": 87.94178794178794,
+  "accuracy_gap_pp": 2.949360044518634,
+  "split_counts": {
+    "train": 3249,
+    "validation": 574,
+    "test": 1797
+  }
+}

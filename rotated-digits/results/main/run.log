@@ -1,0 +1,9 @@
+Training source model
+full [{'name': 'hidden.weight', 'shape': [64, 64], 'count': 4096, 'trainable': True}, {'name': 'hidden.bias', 'shape': [64], 'count': 64, 'trainable': True}, {'name': 'output.weight', 'shape': [10, 64], 'count': 640, 'trainable': True}, {'name': 'output.bias', 'shape': [10], 'count': 10, 'trainable': True}]
+adapter [{'name': 'base.hidden.weight', 'shape': [64, 64], 'count': 4096, 'trainable': False}, {'name': 'base.hidden.bias', 'shape': [64], 'count': 64, 'trainable': False}, {'name': 'base.output.weight', 'shape': [10, 64], 'count': 640, 'trainable': False}, {'name': 'base.output.bias', 'shape': [10], 'count': 10, 'trainable': False}, {'name': 'adapter.down.weight', 'shape': [4, 64], 'count': 256, 'trainable': True}, {'name': 'adapter.down.bias', 'shape': [4], 'count': 4, 'trainable': True}, {'name': 'adapter.up.weight', 'shape': [64, 4], 'count': 256, 'trainable': True}, {'name': 'adapter.up.bias', 'shape': [64], 'count': 64, 'trainable': True}]
+Training full fine-tuning branch
+Training adapter-only branch
+source_only: accuracy=0.6761, params={'total': 4810, 'trainable': 0}
+full: accuracy=0.9533, params={'total': 4810, 'trainable': 4810}
+adapter: accuracy=0.9238, params={'total': 5390, 'trainable': 580}
+Results saved to results/main

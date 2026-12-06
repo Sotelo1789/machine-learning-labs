@@ -1,0 +1,36 @@
+{
+  "config": {
+    "seed": 42,
+    "validation_fraction": 0.15,
+    "rotation_degrees": 15.0,
+    "hidden_dim": 64,
+    "bottleneck_dim": 4,
+    "batch_size": 64,
+    "source_epochs": 100,
+    "adaptation_epochs": 60,
+    "source_lr": 0.001,
+    "full_lr": 0.001,
+    "adapter_lr": 0.001,
+    "cpu_threads": 1
+  },
+  "device": "cpu",
+  "python": "3.12.5 (v3.12.5:ff3bc82f7c9, Aug  7 2024, 05:32:06) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "processor": "arm",
+  "versions": {
+    "torch": "2.11.0",
+    "numpy": "2.4.3",
+    "scipy": "1.17.1",
+    "sklearn": "1.8.0"
+  },
+  "selection": "maximum validation accuracy; minimum validation cross-entropy tie-break; earliest exact tie",
+  "trials_per_method": 1,
+  "timer": "training epochs, validation each epoch, and in-memory checkpoint selection; excludes optimizer construction, data preparation, checkpoint disk I/O and test evaluation",
+  "source_files_sha256": {
+    "run_experiment.py": "b2a9a8baa1bb57076566d3379352877b28e6b485ab424e9a859ea9e119ed7cc0",
+    "peft/__init__.py": "2933db70f36f71726a0897c3430965dbc46f681a76f62ad01d5a205cd1597f9d",
+    "peft/data.py": "d90494d2730ee480e0aae09a8fb63532b5c80fc3dcc0b8cc2cd381863305d34f",
+    "peft/models.py": "4c692ce34d94e2a7886efdb9bb7722c3c4d24addbcae3a732882bc407cf70670",
+    "peft/train.py": "2bcf531f76423073c3368f86093996a84dc50d08002e6cd8382bc79e6d2e1d4b"
+  }
+}
